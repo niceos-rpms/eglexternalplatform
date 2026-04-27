@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "eglexternalplatform-1.2.1.tar.gz",
+      "gost12": "0552892eb8b50efcf2d52e50fa59f8a3dce19670c09c581b5b319cc94ffd12e0",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "eglexternalplatform-1.2.1.tar.gz",
+      "remote_url": "https://github.com/NVIDIA/eglexternalplatform/archive/1.2.1/eglexternalplatform-1.2.1.tar.gz",
+      "sha256": "5089ceb054ca50c85837f015756a3d0f2f75cf2a98c9e5fbcbcfb8206137f76e",
+      "size": 10610,
+      "token": "https://github.com/NVIDIA/eglexternalplatform/archive/1.2.1/eglexternalplatform-1.2.1.tar.gz",
+      "wanted": "eglexternalplatform-1.2.1.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "eglexternalplatform",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.2.1-1",
+    "name": "eglexternalplatform",
+    "release": "1",
+    "version": "1.2.1"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "eglexternalplatform.spec",
+    "gost12": "288ce3c38bffd0d6da123965e6df14b36bfcc4d58ef20f6ff68786a830ce0ca4",
+    "preprocessed_sha256": "2054431153949b8a8f47c759d40b2d11ca2af202ea2120550ca78ef770b08c43",
+    "sha256": "ca49e14e36ee13f2c12137076613f56adc61592acd3f3187f9cfee1efb77926d"
+  }
+}

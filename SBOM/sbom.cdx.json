@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/NVIDIA"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "eglexternalplatform",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "eglexternalplatform"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.2.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "ca49e14e36ee13f2c12137076613f56adc61592acd3f3187f9cfee1efb77926d"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "2215271e5d913475f5cbd56bc9b070951cf2ebd6225de5b94763e733530073ed"
+        }
+      ],
+      "purl": "pkg:rpm/eglexternalplatform@1.2.1-1",
+      "type": "library",
+      "version": "1.2.1-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "5089ceb054ca50c85837f015756a3d0f2f75cf2a98c9e5fbcbcfb8206137f76e"
+        }
+      ],
+      "name": "eglexternalplatform-1.2.1.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/NVIDIA/eglexternalplatform/archive/1.2.1/eglexternalplatform-1.2.1.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "eglexternalplatform-1.2.1.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/NVIDIA"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "eglexternalplatform",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "eglexternalplatform"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.2.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "ca49e14e36ee13f2c12137076613f56adc61592acd3f3187f9cfee1efb77926d"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "2215271e5d913475f5cbd56bc9b070951cf2ebd6225de5b94763e733530073ed"
+        }
+      ],
+      "purl": "pkg:rpm/eglexternalplatform@1.2.1-1",
+      "type": "library",
+      "version": "1.2.1-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

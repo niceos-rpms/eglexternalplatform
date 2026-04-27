@@ -1,0 +1,101 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:nvidia:eglexternalplatform:*:*:*:*:*:*:*:*",
+      "reason": "github NVIDIA/eglexternalplatform"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:eglexternalplatform:eglexternalplatform:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "meson"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/eglexternalplatform@1.2.1-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "2215271e5d913475f5cbd56bc9b070951cf2ebd6225de5b94763e733530073ed",
+  "metadata_format": 2,
+  "package_dir": "eglexternalplatform",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/eglexternalplatform.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "eglexternalplatform-1.2.1.tar.gz",
+        "gost12": "0552892eb8b50efcf2d52e50fa59f8a3dce19670c09c581b5b319cc94ffd12e0",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "eglexternalplatform-1.2.1.tar.gz",
+        "remote_url": "https://github.com/NVIDIA/eglexternalplatform/archive/1.2.1/eglexternalplatform-1.2.1.tar.gz",
+        "sha256": "5089ceb054ca50c85837f015756a3d0f2f75cf2a98c9e5fbcbcfb8206137f76e",
+        "size": 10610,
+        "token": "https://github.com/NVIDIA/eglexternalplatform/archive/1.2.1/eglexternalplatform-1.2.1.tar.gz",
+        "wanted": "eglexternalplatform-1.2.1.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.2.1-1",
+    "gost12": "288ce3c38bffd0d6da123965e6df14b36bfcc4d58ef20f6ff68786a830ce0ca4",
+    "license": "MIT",
+    "name_tag": "eglexternalplatform",
+    "preprocessed_sha256": "2054431153949b8a8f47c759d40b2d11ca2af202ea2120550ca78ef770b08c43",
+    "release": "1",
+    "sha256": "ca49e14e36ee13f2c12137076613f56adc61592acd3f3187f9cfee1efb77926d",
+    "summary": "EGL External Platform interface headers",
+    "url": "https://github.com/NVIDIA",
+    "version": "1.2.1"
+  },
+  "upstream_hints": {
+    "github": [
+      "NVIDIA/eglexternalplatform"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com"
+    ]
+  }
+}
